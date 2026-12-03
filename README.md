@@ -6,6 +6,7 @@ Class A CDL driver, former business owner, construction trades professional and 
 
 - Commercial trucking and flatbed transportation
 - Recycling and property cleanup business ownership
+- Bridge construction
 - Concrete installation and demolition, grading and land clearing
 - Underground utilities, water and sewer, excavation and hydrovac work
 - Blacktop patching and repair
