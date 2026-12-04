@@ -70,3 +70,13 @@ I have raced motocross since childhood, including competition in the 30B class, 
 
 <img src="https://michaelmalachesenracing.wordpress.com/wp-content/uploads/2026/12/82fbd8d8-cbed-464e-a3de-9ab18ccee07f.jpg?w=640" alt="Harley workshop projects" width="310"> <img src="https://michaelmalachesenracing.wordpress.com/wp-content/uploads/2026/12/bfe11e65-587e-42b5-8ad7-393024f97c5f.jpg?w=640" alt="Primary chain and clutch assembly" width="310"> <img src="https://michaelmalachesenracing.wordpress.com/wp-content/uploads/2026/12/snapchat-759563398.jpg?w=640" alt="Motorcycle frame and electrical work" width="310">
 
+
+## Published racing record
+
+The [2022 AMA District 23 year-end award standings](https://static1.squarespace.com/static/5a53d24d4c326dabfc5e9b27/t/635c531485f1914d45bab07d/1666994965297/2022%2BMX%2BYear%2BEnd%2BAward%2BStandings.pdf#page=13) list Mike Malachesen (#444) third in 30+ Vet B with 321 points. See my [racing background and results](https://michaelmalachesenracing.wordpress.com/about/) for more context.
+
+## More about my work
+
+I hold a Class A CDL with a tanker endorsement. My transportation experience includes local flatbed freight, precast concrete, steel coils, dump trucks with tag trailers, hydrovac equipment and hotshot hauling. I previously operated a recycling business for approximately nine years.
+
+My [professional background](https://michaelmalachesen.wordpress.com/about/) and [project portfolio](https://michaelmalachesen.wordpress.com/) cover my trucking, construction and former business experience.
