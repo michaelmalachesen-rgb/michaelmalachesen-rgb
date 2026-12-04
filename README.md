@@ -80,3 +80,13 @@ The [2022 AMA District 23 year-end award standings](https://static1.squarespace.
 I hold a Class A CDL with a tanker endorsement. My transportation experience includes local flatbed freight, precast concrete, steel coils, dump trucks with tag trailers, hydrovac equipment and hotshot hauling. I previously operated a recycling business for approximately nine years.
 
 My [professional background](https://michaelmalachesen.wordpress.com/about/) and [project portfolio](https://michaelmalachesen.wordpress.com/) cover my trucking, construction and former business experience.
+
+
+## Profiles and recent stories
+
+- [Michael Malachesen — LinkedIn](https://www.linkedin.com/in/michael-malachesen-aab45b454/)
+- [Michael Malachesen — YouTube](https://www.youtube.com/@MichaelMalachesenRacing)
+
+## Additional published racing source
+
+The [2023 Gold Cup Series final standings](https://static1.squarespace.com/static/5c3a2feacc8fed9db69e53e1/t/6500bac937db8f07925b5e6f/1694546633900/2023%2BGold%2BCup%2BSeries%2B-%2BFinal%2Bfor%2BWebsite.pdf#page=3) list Mike Malachesen in 30+ Vet B with 175 points.
